@@ -195,7 +195,7 @@
 
     // Gentle depth: devices follow the pointer.
     if (finePointer && !reduce) {
-      var hero = doc.querySelector('.hero'), tx = 0, ty = 0, vx = 0, vy = 0, gx = 0, gy = 0, raf = 0;
+      var hero = stage.closest('section'), tx = 0, ty = 0, vx = 0, vy = 0, gx = 0, gy = 0, raf = 0;
       var layers = [['.st-site', 10], ['.st-app', 22], ['.st-ad', 30]];
       function tick() {
         // critically damped follow
