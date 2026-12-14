@@ -814,3 +814,13 @@ h1 em,h2 em,h3 em,.statement-h em{font-family:var(--serif);font-style:italic;fon
 @media (prefers-reduced-motion:reduce){.up,.intro-bird .bw{animation:none!important}.intro{display:none!important}}
 @media print{.intro{display:none}}
 @media (min-width:901px){.showcase .stage{aspect-ratio:16/8.6}.showcase .st-site{left:17%;width:66%}.showcase .st-app{top:18%}.showcase .st-ad{top:20%}}
+.callcards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cc{padding:clamp(26px,3vw,40px);border-radius:var(--r-lg);background:var(--paper2)}
+.cc:nth-child(1){background:#FFE7A0}.cc:nth-child(2){background:var(--pink)}.cc:nth-child(3){background:var(--sky)}
+.cc-n{display:block;font:italic 500 4rem/1 var(--serif);color:var(--red);margin-bottom:14px}
+.cc-h{font:700 1.6rem/1.1 var(--display);letter-spacing:-.035em;margin-bottom:.4em}
+.cc p{margin:0;color:var(--ink2)}
+.call-cta{margin:clamp(28px,4vw,48px) 0 10px}
+.call-note{color:var(--muted);font-size:.9375rem}
+@media (max-width:860px){.callcards{grid-template-columns:1fr}}
+.head3.center .eyebrow{justify-content:center}
