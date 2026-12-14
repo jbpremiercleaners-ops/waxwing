@@ -952,3 +952,22 @@ body .phero[style]{background:color-mix(in srgb,var(--a) 16%,#fff)}
 .rv-q{display:block;height:auto;font-size:24cqw;line-height:.9;margin:-2cqw 0 -9cqw}
 .rv-text{font-size:11cqw}
 .band{background:#C81810}.band-p{opacity:1}
+
+/* ---- Service cards as flat colour tiles (no icon boxes) ---- */
+.svc-grid{counter-reset:svc;gap:16px}
+.svc{counter-increment:svc}
+.svc-ico{display:none}
+.svc a{position:relative;min-height:260px;padding:clamp(26px,2.6vw,36px);border:0;border-radius:30px;box-shadow:none;background:#FFD23F;color:var(--ink);overflow:hidden;isolation:isolate;transition:transform .6s var(--ease)}
+.svc a:hover{transform:scale(1.015);box-shadow:none}
+.svc a::before{content:counter(svc,decimal-leading-zero);display:block;margin-bottom:auto;padding-bottom:28px;font:italic 500 clamp(3.4rem,2.6rem + 2vw,4.6rem)/.9 var(--serif);letter-spacing:-.04em}
+.svc-h{font:700 clamp(1.6rem,1.3rem + .8vw,2rem)/1.05 var(--display);letter-spacing:-.035em}
+.svc p{color:inherit;opacity:.85}
+.svc-more{color:inherit;font-weight:600}
+.svc:nth-child(6n+1) a{background:#E5231B;color:#fff}.svc:nth-child(6n+1) a::before{color:#FFD23F}
+.svc:nth-child(6n+2) a{background:#FFD23F}.svc:nth-child(6n+2) a::before{color:#C81810}
+.svc:nth-child(6n+3) a{background:#2B3FE0;color:#fff}.svc:nth-child(6n+3) a::before{color:#FFC9D9}
+.svc:nth-child(6n+4) a{background:#FFC9D9}.svc:nth-child(6n+4) a::before{color:#C81810}
+.svc:nth-child(6n+5) a{background:#1D1D1F;color:#fff}.svc:nth-child(6n+5) a::before{color:#FFD23F}
+.svc:nth-child(6n+6) a{background:#C6EEDC}.svc:nth-child(6n+6) a::before{color:#2B3FE0}
+.svc-grid--sm .svc a{min-height:200px;padding:24px}
+.svc-grid--sm .svc a::before{font-size:2.8rem;padding-bottom:18px}
