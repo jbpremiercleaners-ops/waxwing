@@ -455,6 +455,9 @@ button,input,textarea,select{font:inherit;color:inherit}
 .band-bird{width:120px;margin-bottom:12px;transform:rotate(-10deg)}
 .band-h{font-size:clamp(2.2rem,1.3rem + 4vw,4.4rem);line-height:1;letter-spacing:-.045em;font-weight:800;max-width:16ch;margin-bottom:.4em}
 .band-p{font-size:clamp(1.0625rem,1rem + .4vw,1.3rem);max-width:44ch;opacity:.92;margin-bottom:1.8em}
+.band-ctas{display:flex;flex-direction:column;align-items:center;gap:16px}
+.band-alt{color:#fff;font-weight:600;font-size:1.0625rem;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.band-alt:hover{text-decoration-thickness:2.5px}
 
 /* Footer */
 .foot{background:#120E0D;color:rgba(246,239,233,.72);padding:clamp(56px,7vw,88px) 0 32px;font-size:.9688rem}
