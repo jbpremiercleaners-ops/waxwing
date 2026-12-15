@@ -73,7 +73,7 @@
     return out;
   }
 
-  /* ----- Availability from Google Calendar (via Make) ----- */
+  /* ----- Availability (via Make) ----- */
   function fetchBusy(force) {
     if (!AVAIL) { state.busy = []; return Promise.resolve(); }
     if (!force && state.busy && Date.now() - state.busyAt < 60e3) return Promise.resolve();
