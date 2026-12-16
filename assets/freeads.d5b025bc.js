@@ -37,6 +37,7 @@
     var qs = new URLSearchParams(location.search);
     data.set('src', (qs.get('src') || fld('src').value || '').slice(0, 40));
     data.set('ref', (qs.get('b') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40));
+    data.set('partner', (qs.get('p') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40));
     data.set('page', location.pathname);
     btn.classList.add('is-busy'); btn.disabled = true;
 
