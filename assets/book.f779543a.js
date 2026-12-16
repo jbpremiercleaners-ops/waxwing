@@ -198,7 +198,13 @@
     if (v) { var r = form.querySelector('input[name="service"][value="' + v + '"]'); if (r) r.checked = true; }
     var type = q.get('type');
     if (type) form.dataset.type = type;
+    /* Where the booking came from, e.g. /book/?src=gbp (Google Business Profile) or a utm_source */
+    var src = (q.get('src') || q.get('utm_source') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30);
+    if (src) form.dataset.src = src;
+    var vid = (q.get('utm_content') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 30);
+    if (vid) form.dataset.vid = vid;
   })();
+  var SRC_NAMES = { gbp: 'Google Business Profile', google: 'Google', instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok', linkedin: 'LinkedIn', youtube: 'YouTube', partner: 'a partner', referral: 'a referral', letter: 'a letter', email: 'an email' };
 
   /* ----- Submit ----- */
   function showErr(msg) { errEl.textContent = msg; errEl.hidden = !msg; }
@@ -230,9 +236,12 @@
     data.set('location', callType() === 'in-person chat' ? fld('location').value.trim() : '');
     var notes = fld('notes').value.trim();
     if (form.dataset.type) notes = (notes ? notes + '\n\n' : '') + 'Came from the ' + form.dataset.type + ' concept.';
+    if (form.dataset.src) notes = (notes ? notes + '\n\n' : '') + 'Booked via ' + (SRC_NAMES[form.dataset.src] || form.dataset.src) + (form.dataset.vid ? ' (video ' + form.dataset.vid + ')' : '') + '.';
     data.set('notes', notes);
     data.set('company', fld('company').value);
     data.set('page', location.pathname);
+    data.set('src', form.dataset.src || '');
+    data.set('vid', form.dataset.vid || '');
 
     var ctrl = window.AbortController ? new AbortController() : null;
     var timer = setTimeout(function () { ctrl && ctrl.abort(); }, 30000);
