@@ -1,6 +1,6 @@
 {
- "name": "Waxwing Studio",
- "short_name": "Waxwing",
+ "name": "Backstamp Studio",
+ "short_name": "Backstamp",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

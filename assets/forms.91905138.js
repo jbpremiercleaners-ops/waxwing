@@ -1,4 +1,4 @@
-/* Waxwing Studio: small website forms (calculator plan, partner sign-up, referrals). Each posts to the same Make.com webhook, marked with its type. */
+/* Backstamp Studio: small website forms (calculator plan, partner sign-up, referrals). Each posts to the same Make.com webhook, marked with its type. */
 (function () {
   'use strict';
   var qs = new URLSearchParams(location.search);
@@ -49,7 +49,7 @@
         .catch(function () {
           clearTimeout(timer);
           btn.disabled = false; btn.classList.remove('is-busy');
-          showErr('We couldn’t send that. Please check your connection and try again, or email info@waxwingstudio.co.uk.');
+          showErr('We couldn’t send that. Please check your connection and try again, or email info@backstamp.co.uk.');
         });
     });
   });

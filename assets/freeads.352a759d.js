@@ -1,4 +1,4 @@
-/* Waxwing Studio — free ads request. Posts to the same Make.com webhook as bookings, marked type=ads. */
+/* Backstamp Studio — free ads request. Posts to the same Make.com webhook as bookings, marked type=ads. */
 (function () {
   'use strict';
   var box = document.getElementById('fa');
@@ -52,7 +52,7 @@
       .catch(function () {
         clearTimeout(timer);
         btn.classList.remove('is-busy'); btn.disabled = false;
-        showErr('We couldn’t send that. Please check your connection and try again, or email info@waxwingstudio.co.uk.');
+        showErr('We couldn’t send that. Please check your connection and try again, or email info@backstamp.co.uk.');
       });
   });
 

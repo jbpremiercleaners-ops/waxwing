@@ -1,4 +1,4 @@
-/* Waxwing Studio: member maths calculator. Everything runs in the browser; nothing is sent unless the visitor asks for a plan. */
+/* Backstamp Studio: member maths calculator. Everything runs in the browser; nothing is sent unless the visitor asks for a plan. */
 (function () {
   'use strict';
   var root = document.getElementById('calc');

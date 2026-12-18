@@ -1,4 +1,4 @@
-/* Waxwing Studio — interactions. No libraries. */
+/* Backstamp Studio — interactions. No libraries. */
 (function () {
   'use strict';
   window.__ww = true;

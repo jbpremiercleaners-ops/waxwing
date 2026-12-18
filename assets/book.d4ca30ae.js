@@ -1,4 +1,4 @@
-/* Waxwing Studio — booking. Talks to two Make.com webhooks backed by Google Calendar. */
+/* Backstamp Studio — booking. Talks to two Make.com webhooks backed by Google Calendar. */
 (function () {
   'use strict';
   var box = document.getElementById('booker');
@@ -272,13 +272,13 @@
 
   function finish(confirmed) {
     var s = state.slot;
-    var title = 'Call with Waxwing Studio';
-    var details = 'Your free ' + minutes() + '-minute ' + (callType() === 'in-person chat' ? 'chat' : 'call') + ' with Waxwing Studio.';
+    var title = 'Call with Backstamp Studio';
+    var details = 'Your free ' + minutes() + '-minute ' + (callType() === 'in-person chat' ? 'chat' : 'call') + ' with Backstamp Studio.';
     var loc = callType() === 'in-person chat' ? (fld('location').value.trim() || 'In person') : 'Phone or video (we’ll send details)';
     var g = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(title) +
       '&dates=' + stamp(s.start) + '/' + stamp(s.end) + '&details=' + encodeURIComponent(details) + '&location=' + encodeURIComponent(loc);
-    var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Waxwing Studio//Booking//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
-      'UID:' + Date.now() + '-' + Math.random().toString(36).slice(2) + '@waxwing', 'DTSTAMP:' + stamp(new Date()),
+    var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Backstamp Studio//Booking//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+      'UID:' + Date.now() + '-' + Math.random().toString(36).slice(2) + '@backstamp.co.uk', 'DTSTAMP:' + stamp(new Date()),
       'DTSTART:' + stamp(s.start), 'DTEND:' + stamp(s.end), 'SUMMARY:' + title, 'DESCRIPTION:' + details.replace(/,/g, '\\,'),
       'LOCATION:' + loc.replace(/,/g, '\\,'), 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     doneEl.querySelector('[data-gcal]').href = g;

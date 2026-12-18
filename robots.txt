@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://waxwingstudio.co.uk/sitemap.xml
+Sitemap: https://backstamp.co.uk/sitemap.xml
